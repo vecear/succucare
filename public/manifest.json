@@ -1,0 +1,16 @@
+{
+  "name": "Succucare 植物照護",
+  "short_name": "Succucare",
+  "description": "記錄澆水、施肥、生長狀況，不再忘記照顧你的植物",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable any" }
+  ],
+  "categories": ["lifestyle", "productivity"],
+  "lang": "zh-TW"
+}
